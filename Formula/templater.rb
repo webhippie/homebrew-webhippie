@@ -6,8 +6,8 @@ class Templater < Formula
   homepage "https://webhippie.github.io/templater"
   license "Apache-2.0"
 
-  url "https://github.com/webhippie/templater/archive/refs/tags/v2.8.0.tar.gz"
-  sha256 "e77bd057248947e530dabba2aff3a7e1608dc0d149d0d4fa9fbc51a5dcede3ca"
+  url "https://github.com/webhippie/templater/archive/refs/tags/v2.9.0.tar.gz"
+  sha256 "27fb4fe6706d097bb8db16fc6b657d51474afcee313c7561b1de1ac5ca21fe1b"
   head "https://github.com/webhippie/templater.git", branch: "master"
 
   test do
