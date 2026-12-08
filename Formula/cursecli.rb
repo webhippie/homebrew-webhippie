@@ -6,8 +6,8 @@ class Cursecli < Formula
   homepage "https://webhippie.github.io/cursecli"
   license "Apache-2.0"
 
-  url "https://github.com/webhippie/cursecli/archive/refs/tags/v2.9.0.tar.gz"
-  sha256 "19ca0258c1536fb9bced83adfa37cdbab90100e8ef534271f56d437a135edb90"
+  url "https://github.com/webhippie/cursecli/archive/refs/tags/v2.10.0.tar.gz"
+  sha256 "bda5874a9d2ab3042265489888ea324a602d90f8137870ccc549c9921b515828"
   head "https://github.com/webhippie/cursecli.git", branch: "master"
 
   test do
