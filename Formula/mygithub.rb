@@ -6,8 +6,8 @@ class Mygithub < Formula
   homepage "https://webhippie.github.io/mygithub"
   license "Apache-2.0"
 
-  url "https://github.com/webhippie/mygithub/archive/refs/tags/v19.1.0.tar.gz"
-  sha256 "b1e7700b3609896ad5248f2cc25c48786099a755b8703abb4d791a99ca3c19d4"
+  url "https://github.com/webhippie/mygithub/archive/refs/tags/v19.2.0.tar.gz"
+  sha256 "0260464caef8a313c1220ab5dfea765352adeca620b442f94951af5f8a353087"
   head "https://github.com/webhippie/mygithub.git", branch: "master"
 
   test do
