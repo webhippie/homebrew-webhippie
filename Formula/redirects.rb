@@ -6,8 +6,8 @@ class Redirects < Formula
   homepage "https://webhippie.github.io/redirects"
   license "Apache-2.0"
 
-  url "https://github.com/webhippie/redirects/archive/refs/tags/v2.14.0.tar.gz"
-  sha256 "f9d17430c4258961b26d35ee3bcb6312ffd5e13d29084c96725e3dcffbd29491"
+  url "https://github.com/webhippie/redirects/archive/refs/tags/v2.15.0.tar.gz"
+  sha256 "4760512ed41faca412292a653d71450dd2cedfc17bd020fd1954793d3124efff"
   head "https://github.com/webhippie/redirects.git", branch: "master"
 
   test do
