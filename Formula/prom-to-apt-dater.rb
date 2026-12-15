@@ -6,8 +6,8 @@ class PromToAptDater < Formula
   homepage "https://webhippie.github.io/prom-to-apt-dater"
   license "Apache-2.0"
 
-  url "https://github.com/webhippie/prom-to-apt-dater/archive/refs/tags/v2.11.0.tar.gz"
-  sha256 "7f789f6b530aed3241088302b37a13eaa1d94bed9cf9c64f0a518703a3646f46"
+  url "https://github.com/webhippie/prom-to-apt-dater/archive/refs/tags/v2.11.1.tar.gz"
+  sha256 "4956bd94402185b064338c78fcf04baec363d0cf251482c2fcf3d88294125c21"
   head "https://github.com/webhippie/prom-to-apt-dater.git", branch: "master"
 
   test do
