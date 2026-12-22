@@ -6,8 +6,8 @@ class Medialize < Formula
   homepage "https://webhippie.github.io/medialize"
   license "Apache-2.0"
 
-  url "https://github.com/webhippie/medialize/archive/refs/tags/v2.11.1.tar.gz"
-  sha256 "4342a3e9f4954bdd6311c6e46acb14a2461f67aff5613d829bad0587b057c89a"
+  url "https://github.com/webhippie/medialize/archive/refs/tags/v2.11.2.tar.gz"
+  sha256 "566fe4765e194a8d997d1fba21607ce5a4fe310b410789ebfe2007e044967272"
   head "https://github.com/webhippie/medialize.git", branch: "master"
 
   test do
