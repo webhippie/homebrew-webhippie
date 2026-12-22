@@ -6,8 +6,8 @@ class Terrastate < Formula
   homepage "https://webhippie.github.io/terrastate"
   license "Apache-2.0"
 
-  url "https://github.com/webhippie/terrastate/archive/refs/tags/v2.13.1.tar.gz"
-  sha256 "6750ab5a918014d848124f51c59e071793c7016435d81ab4f0590c4f4d70ac83"
+  url "https://github.com/webhippie/terrastate/archive/refs/tags/v2.13.2.tar.gz"
+  sha256 "6c6bfb488c1025a3f9d1d9f7580dce0bf3e8ea5c4b8aa1478700ed58733b2a7f"
   head "https://github.com/webhippie/terrastate.git", branch: "master"
 
   test do
