@@ -6,8 +6,8 @@ class Errors < Formula
   homepage "https://webhippie.github.io/errors"
   license "Apache-2.0"
 
-  url "https://github.com/webhippie/errors/archive/refs/tags/v2.13.1.tar.gz"
-  sha256 "88877a716598e6321ecbbf0ec3e64de638f7758a9365ca4670a321f037a48b46"
+  url "https://github.com/webhippie/errors/archive/refs/tags/v2.13.2.tar.gz"
+  sha256 "29393fa366bcef9d74b91d046b82ced05939c80b9958a7d224878e8139c701fa"
   head "https://github.com/webhippie/errors.git", branch: "master"
 
   test do
